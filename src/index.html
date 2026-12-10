@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Palette Studio</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <main>
+    <header><span class="eyebrow">DEVOPS / ЛР 7</span><h1>Palette Studio<span>.</span></h1><p>Коллекция цветовых палитр</p></header>
+    <section class="panel">
+      <h2>Подключение к API</h2>
+      <form id="connect"><label for="server">Адрес сервера</label><div class="inline"><input id="server" required placeholder="http://localhost:8765"><button>Подключить</button></div></form>
+      <p id="status" role="status">Укажите адрес и нажмите «Подключить».</p>
+    </section>
+    <section class="panel">
+      <h2>Новая палитра</h2>
+      <form id="create"><label for="name">Название</label><input id="name" maxlength="60" required placeholder="Например, закат"><label for="colors">Цвета (2–8, HEX)</label><input id="colors" required placeholder="#F1A08C, #202B53"><div class="inline"><button>Добавить палитру</button><button type="button" class="secondary" id="example">Заполнить пример</button></div></form>
+    </section>
+    <section><div class="section-title"><h2>Моя коллекция</h2><span id="count">0 шт.</span></div><div id="items" class="items"><p class="empty">Подключитесь к серверу.</p></div></section>
+  </main>
+  <script type="module" src="./app.js"></script>
+</body>
+</html>

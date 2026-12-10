@@ -1,0 +1,1 @@
+{"name":"palette-web","version":"1.0.0","private":true,"type":"module","scripts":{"build":"node build.js","test":"node --test","check":"node --check src/app.js && node --check src/logic.js && node --check build.js && node --check logic.test.js"},"engines":{"node":">=18"}}
