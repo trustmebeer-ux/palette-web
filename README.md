@@ -10,3 +10,5 @@
 OpenAPI: https://trustmebeer-ux.github.io/palette-api/ .
 
 Команды: `npm test` — тесты, `npm run check` — синтаксическая проверка, `npm run build` — сборка в dist/. Зависимостей npm нет. Pull Request запускает две независимые проверки; push в main публикует собранный сайт на GitHub Pages.
+
+Автоматические проверки CI/CD.
